@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.1 - 2026-11-28
+
+### Fixed
+- Frontrise was not started at login: "Start at login" was off by default, so only
+  the extension's panel icon appeared. It is now on by default, and the
+  autostart entry no longer gets a " (deleted)" path after an update.
+
 ## 0.5.0 - 2026-11-13
 
 ### Added

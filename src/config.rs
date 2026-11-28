@@ -157,7 +157,7 @@ impl Default for Settings {
             pause_on_power_saver: true,
             pause_when_fullscreen: true,
             react_to_sound: true,
-            autostart: false,
+            autostart: true,
             lock_screen: true,
             panel_icon: true,
             hardware_decoding: false,
