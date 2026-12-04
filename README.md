@@ -252,4 +252,4 @@ the work directory.
 
 ## License
 
-Frontrise is released under the [MIT License](LICENSE).
+Frontrise is released under the [GNU General Public License v3.0](LICENSE).
